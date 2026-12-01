@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "input-hub": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/mcp-server.mjs"
+      ],
+      "env": {
+        "INPUT_HUB_APP_HTML": "${PLUGIN_ROOT}/server/app.html",
+        "INPUT_HUB_CONFIG_PATH": "${PLUGIN_DATA}/config.json",
+        "INPUT_HUB_DATA_DIR": "${PLUGIN_DATA}/data"
+      }
+    }
+  }
+}

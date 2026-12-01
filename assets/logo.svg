@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="ih-bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#ih-bg)" />
+  <rect x="13" y="13" width="102" height="102" rx="23" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="2" />
+  <rect x="30" y="54" width="6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.88" />
+  <rect x="41" y="42" width="6" height="44" rx="3" fill="#FFFFFF" />
+  <rect x="52" y="50" width="6" height="28" rx="3" fill="#FFFFFF" fill-opacity="0.9" />
+  <rect x="68" y="45" width="30" height="7" rx="3.5" fill="#FFFFFF" />
+  <rect x="68" y="60" width="24" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.9" />
+  <rect x="68" y="75" width="28" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.82" />
+  <path d="M95 28L97.5 34.5L104 37L97.5 39.5L95 46L92.5 39.5L86 37L92.5 34.5L95 28Z" fill="#FEF08A" />
+</svg>

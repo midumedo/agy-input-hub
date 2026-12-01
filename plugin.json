@@ -1,0 +1,18 @@
+{
+  "name": "input-hub",
+  "displayName": "Input Hub",
+  "description": "Side-pane ASR dictation refiner, personal lexicon/confusion manager, and zero-pollution prompt workbench.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "midumedo",
+    "url": "https://github.com/midumedo"
+  },
+  "homepage": "https://github.com/midumedo/agy-input-hub#readme",
+  "repository": "https://github.com/midumedo/agy-input-hub",
+  "suggestedPrompts": [
+    "Open Input Hub side pane to refine my voice-dictated prompt",
+    "Review and manage my ASR confusion map and lexicon in Input Hub",
+    "Configure my LLM provider and refinement strategies in Input Hub"
+  ]
+}
