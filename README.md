@@ -6,7 +6,8 @@ Side-pane ASR dictation refiner, personal lexicon/confusion manager, and zero-po
 
 ## Features
 
-- **Zero Main-Chat Pollution**: Runs in AGY's right-hand `aux_pane` with all data/LLM tools marked `visibility: ["app"]` — never injects hooks or system prompts into your main conversation KV cache.
+- **Zero Main-Chat Pollution**: Runs as a native AGY Sidecar Web UI in the right-hand `aux_pane` (`SIDECAR_UI_ENTRYPOINT_AUX_PANE`) — injects zero MCP tools, hooks, or system prompts into your main conversation KV cache.
+- **Per-Window Conversation Lock**: Reads native `window.sidecar.conversationId` and live `workspaceUris` so multiple open AGY windows stay strictly locked to their own active conversations.
 - **Multi-Strategy Parallel Refinement**: Turn messy voice dictation (ASR output) into clean, ready-to-send prompts using customizable strategies (`minimal-clean`, `clear-organize`, `agent-prompt`, `deep-articulate`, `exploratory-reframe`).
 - **Context-Aware**: Safely reads your active conversation transcript (`transcript.jsonl` / SQLite session binding) with multi-window isolation and subagent filtering.
 - **Personal Lexicon & Confusion Map**: Automatically tracks frequent technical terms, ASR homophone/near-sound corrections, and supports one-click trace distillation.
@@ -46,7 +47,7 @@ After cloning, open the `+` menu in Antigravity's right side pane and select **I
 
 1. Open the **Settings** tab in Input Hub.
 2. Choose `apiFormat` (`openai-responses`, `openai-chat`, or `gemini-native`), enter your `baseUrl`, `apiKey`, and `model`, then save.
-3. All configuration, SQLite refinement traces (`input_hub.db`), lexicon/confusion rules, strategies, and staged attachments are stored locally inside Antigravity's `${PLUGIN_DATA}` directory (`INPUT_HUB_CONFIG_PATH` / `INPUT_HUB_DATA_DIR`) and are never sent anywhere except your configured LLM endpoint.
+3. All configuration, SQLite refinement traces (`input_hub.db`), lexicon/confusion rules, strategies, and staged attachments are stored locally inside Antigravity's Sidecar data directory (`ANTIGRAVITY_EXECUTABLE_DATA_DIR`, mapped via `INPUT_HUB_CONFIG_PATH` / `INPUT_HUB_DATA_DIR`) and are never sent anywhere except your configured LLM endpoint.
 
 ### Optional Environment Overrides
 

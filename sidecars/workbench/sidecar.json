@@ -1,0 +1,26 @@
+{
+  "command": "node",
+  "args": [
+    "server.mjs"
+  ],
+  "env": {
+    "INPUT_HUB_USE_SIDECAR_DATA_DIR": "1"
+  },
+  "restart_policy": "always",
+  "display_name": "Input Hub",
+  "description": "Side-pane ASR dictation refiner, personal lexicon/confusion manager, and zero-pollution prompt workbench.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": true
+  },
+  "ui_config": {
+    "display_name": "Input Hub",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Input Hub"
+      }
+    ]
+  }
+}
